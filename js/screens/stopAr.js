@@ -42,6 +42,7 @@ export default {
       <div class="ar-bottom" data-bottom>
         <button class="btn" data-open>Hear ${esc(content.persona.name)}'s story</button>
       </div>
+      <div class="sheet-backdrop" data-backdrop></div>
       ${storyCard(stop, content.persona.name, isLast)}`;
   },
 
@@ -60,6 +61,7 @@ export default {
     el.querySelector('[data-open]').addEventListener('click', () => {
       el.querySelector('[data-bottom]').classList.add('hide');
       hint.classList.add('hide');
+      el.querySelector('[data-backdrop]').classList.add('show');
       openStoryCard(el);
     });
 

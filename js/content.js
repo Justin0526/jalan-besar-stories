@@ -50,9 +50,13 @@ export const CONTENT = {
       id: 2, type: "story", title: "The Hardware Row", place: "Chye Seng Huat Hardware, Tyrwhitt Road",
       walk: "~130 m · 2 min", bearing: 70,
       streetViewEmbed: "https://www.google.com/maps/embed?pb=!4v1796530325597!6m8!1m7!1sCHGLwmio24-ma2NcK7VApA!2m2!1d1.311648339653788!2d103.8602618545628!3f109.29790908015941!4f-1.7763120313999252!5f0.7820865974627469",
-      nowPhoto: null, thenOverlay: null,
-      story: "[Ah Hock's story at this stop: 2–4 sentences.]",
-      fact: { text: "[Did you know? fact]", source: "URA (2025, p. 60)" }
+      nowPhoto: null, thenOverlay: "assets/svg/stop2-then.svg",
+      // DRAFT for the team to review. The story is fiction; the fact is from URA (2025, p. 60).
+      story: "Master hands me the key: \"Ah Hock, open up.\" I push the wooden doors back and the smell of oil and iron rolls out. Nails sorted by size, hinges on hooks, paint tins stacked to the beam. Everyone on this road needs something fixed, and today I'm the one who finds it for them.",
+      fact: {
+        text: "This shophouse was once Chye Seng Huat Hardware. Today it's a café and community space, and metal companies still work along Tyrwhitt Road, some run by their original businesses.",
+        source: "URA (2025, p. 60)"
+      }
     },
     {
       id: 3, type: "making", title: "Making Station", place: "Sing Huat Hardware & Machinery",
