@@ -1,0 +1,40 @@
+/* Design tokens. Change the look here, not in the other CSS files. */
+:root {
+  /* Colours */
+  --paper: #F6EFE3;
+  --ink: #1F2A2E;
+  --teal: #0F5C5C;
+  --terracotta: #C8553D;
+  --brass: #C9A227;
+  --white: #FFFFFF;
+  --ink-soft: rgba(31, 42, 46, 0.68);
+  --line: rgba(31, 42, 46, 0.14);
+  --then-tint: #D9C4A0;
+
+  /* Type */
+  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  /* Spacing */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+
+  /* Shape */
+  --radius: 20px;
+  --radius-sm: 12px;
+  --shadow: 0 8px 24px rgba(31, 42, 46, 0.12);
+  --shadow-sm: 0 2px 8px rgba(31, 42, 46, 0.10);
+  --tap: 44px;
+
+  /* Motion */
+  --dur-fast: 200ms;
+  --dur: 350ms;
+  --dur-slow: 500ms;
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-spring: cubic-bezier(0.2, 1.25, 0.3, 1);
+}

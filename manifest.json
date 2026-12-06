@@ -1,0 +1,13 @@
+{
+  "name": "Chapter Festival · Jalan Besar",
+  "short_name": "Chapter Festival",
+  "start_url": "./#/",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F6EFE3",
+  "theme_color": "#0F5C5C",
+  "icons": [
+    { "src": "assets/svg/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
