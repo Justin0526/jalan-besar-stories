@@ -33,7 +33,7 @@ export const CONTENT = {
       "Cloth towel over the shoulder",
       "Canvas shoes"
     ],
-    avatar: null // later: "assets/svg/ah-hock.svg"
+    avatar: "assets/svg/ah-hock.svg"
   },
 
   // walk = distance from the previous stop. bearing = direction arrow in degrees (0 = north).

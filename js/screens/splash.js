@@ -9,16 +9,21 @@ export default {
   name: 'splash',
 
   render: ({ content }) => `
-    <svg class="skyline" viewBox="0 0 200 92" aria-hidden="true"><path pathLength="1" d="${SKYLINE}"/></svg>
-    <div class="stagger">
+    <svg class="skyline" viewBox="0 0 200 96" aria-hidden="true">
+      <circle class="sun" cx="150" cy="24" r="12"/>
+      <path class="outline" pathLength="1" d="${SKYLINE}"/>
+      <path class="ground" pathLength="1" d="M0 92 H200"/>
+    </svg>
+    <div class="splash-text">
       <p class="eyebrow">${esc(content.app.place)}</p>
       <h1>${esc(content.app.name)}</h1>
+      <div class="tile-divider" aria-hidden="true"></div>
       <p class="muted">${esc(content.app.tagline)}</p>
     </div>`,
 
   bind(el, { go }) {
     const next = () => go('/home', { replace: true });
-    const timer = setTimeout(next, 2000);
+    const timer = setTimeout(next, 2600);
     el.addEventListener('click', () => { clearTimeout(timer); next(); });
     return () => clearTimeout(timer);
   }

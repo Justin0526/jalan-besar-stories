@@ -89,7 +89,7 @@ The station exists to bring people into a local business for a real, hands-on he
 3. ~~Copy the pattern to stops 1, 4 and 5~~ (done; story text still in review)
 4. ~~Making Station: add the 6a "Step inside" screen, then polish the 6b digital tag~~ (done)
 5. ~~Recap and final screen polish~~ (done)
-6. Splash, map animations, illustrations
+6. ~~Splash, map animations, illustrations~~ (done)
 7. Test on real phones and fix anything that breaks the path
 
 ## Done when

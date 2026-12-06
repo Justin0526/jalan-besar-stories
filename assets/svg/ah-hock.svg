@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-labelledby="t">
+  <title id="t">Illustration of Ah Hock, a 16-year-old hardware shop apprentice in a white singlet with a towel over his shoulder</title>
+  <defs>
+    <clipPath id="c"><circle cx="100" cy="100" r="100"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <!-- background: brass with a shophouse window -->
+    <rect width="200" height="200" fill="#C9A227"/>
+    <path d="M128 40 Q150 14 172 40 V120 H128 Z" fill="#B48F1E"/>
+    <path d="M150 26 V120 M128 72 H172" stroke="#A3811A" stroke-width="3"/>
+
+    <!-- neck and shoulders -->
+    <rect x="86" y="118" width="28" height="26" fill="#B98A5C"/>
+    <path d="M30 210 Q34 150 74 140 H126 Q166 150 170 210 Z" fill="#C99B6D"/>
+    <!-- white singlet -->
+    <path d="M58 210 L64 150 Q100 170 136 150 L142 210 Z" fill="#F6EFE3"/>
+    <path d="M64 150 Q100 170 136 150" fill="none" stroke="#E3D7C2" stroke-width="3"/>
+    <!-- towel over left shoulder -->
+    <path d="M118 140 Q138 136 150 146 L144 210 H124 L130 156 Q124 150 116 150 Z" fill="#D9C4A0"/>
+    <path d="M128 168 H146 M127 180 H145" stroke="#C8553D" stroke-width="3"/>
+
+    <!-- head -->
+    <ellipse cx="100" cy="92" rx="34" ry="38" fill="#C99B6D"/>
+    <!-- ears -->
+    <ellipse cx="66" cy="96" rx="6" ry="9" fill="#B98A5C"/>
+    <ellipse cx="134" cy="96" rx="6" ry="9" fill="#B98A5C"/>
+    <!-- short hair -->
+    <path d="M66 86 Q64 50 100 50 Q138 50 134 86 Q126 70 100 68 Q76 68 66 86 Z" fill="#1F2A2E"/>
+    <!-- eyes, brows, smile -->
+    <g fill="#1F2A2E">
+      <ellipse cx="87" cy="96" rx="3.5" ry="4"/>
+      <ellipse cx="113" cy="96" rx="3.5" ry="4"/>
+    </g>
+    <path d="M80 86 q7 -4 14 0 M106 86 q7 -4 14 0" stroke="#1F2A2E" stroke-width="3" stroke-linecap="round" fill="none"/>
+    <path d="M90 112 q10 9 20 0" stroke="#7A4A2E" stroke-width="3" stroke-linecap="round" fill="none"/>
+    <g fill="#D98A6A" opacity="0.45"><circle cx="80" cy="108" r="5"/><circle cx="120" cy="108" r="5"/></g>
+  </g>
+</svg>
