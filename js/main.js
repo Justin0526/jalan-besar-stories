@@ -10,6 +10,7 @@ import map from './screens/map.js';
 import stopGo from './screens/stopGo.js';
 import stopAr from './screens/stopAr.js';
 import making from './screens/making.js';
+import makingTag from './screens/makingTag.js';
 import recap from './screens/recap.js';
 import after from './screens/after.js';
 
@@ -20,6 +21,7 @@ route('/map', map);
 route('/stop/:id/go', stopGo);
 route('/stop/:id/ar', stopAr);
 route('/making', making);
+route('/making/tag', makingTag);
 route('/recap', recap);
 route('/after', after);
 

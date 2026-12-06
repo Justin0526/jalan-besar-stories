@@ -70,7 +70,16 @@ button, input { font: inherit; color: inherit; }
   animation: screen-in var(--dur) var(--ease) both;
 }
 .screen-body { flex: 1; }
-.screen-footer { padding-top: var(--space-4); }
+/* The main button stays in the thumb zone even when the screen scrolls */
+.screen-footer {
+  --pad-b: calc(env(safe-area-inset-bottom) + var(--space-5));
+  position: sticky; bottom: calc(-1 * var(--pad-b)); z-index: 2;
+  padding-top: var(--space-6);
+  padding-bottom: var(--pad-b);
+  margin-top: calc(-1 * var(--space-3));
+  margin-bottom: calc(-1 * var(--pad-b));
+  background: linear-gradient(to bottom, rgba(246, 239, 227, 0), var(--paper) 40%);
+}
 
 @keyframes screen-in {
   from { opacity: 0; transform: translateX(24px); }
