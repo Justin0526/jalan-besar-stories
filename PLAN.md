@@ -86,7 +86,7 @@ The station exists to bring people into a local business for a real, hands-on he
 
 1. ~~Skeleton: all 8 screens, golden path working, deployed~~ (done)
 2. ~~Polish one stop fully (stop 2)~~ (done; story text still in review)
-3. Copy the pattern to stops 1, 4 and 5
+3. ~~Copy the pattern to stops 1, 4 and 5~~ (done; story text still in review)
 4. Making Station: add the 6a "Step inside" screen, then polish the 6b digital tag
 5. Recap and final screen polish
 6. Splash, map animations, illustrations

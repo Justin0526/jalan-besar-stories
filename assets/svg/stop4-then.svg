@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 800" role="img" aria-labelledby="t">
+  <title id="t">Illustration: tiled 1920s terrace houses on Petain Road, with Ah Hock making a delivery</title>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F3E6CC"/>
+      <stop offset="1" stop-color="#E7D3AC"/>
+    </linearGradient>
+    <!-- Peranakan-style tile -->
+    <pattern id="tile" width="20" height="20" patternUnits="userSpaceOnUse">
+      <rect width="20" height="20" fill="#F6EFE3"/>
+      <path d="M10 2 L18 10 L10 18 L2 10 Z" fill="#0F5C5C"/>
+      <circle cx="10" cy="10" r="3.5" fill="#C8553D"/>
+      <g fill="#C9A227"><circle cx="0" cy="0" r="3"/><circle cx="20" cy="0" r="3"/><circle cx="0" cy="20" r="3"/><circle cx="20" cy="20" r="3"/></g>
+    </pattern>
+    <pattern id="tile2" width="20" height="20" patternUnits="userSpaceOnUse">
+      <rect width="20" height="20" fill="#E9F0EC"/>
+      <circle cx="10" cy="10" r="7" fill="none" stroke="#3F6B5E" stroke-width="2"/>
+      <path d="M10 4 V16 M4 10 H16" stroke="#C8553D" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <rect width="400" height="800" fill="url(#sky)"/>
+
+  <!-- two terrace houses -->
+  <g>
+    <!-- gables -->
+    <path d="M10 210 Q105 150 200 210 Z" fill="#E8D5AF" stroke="#C8A878" stroke-width="3"/>
+    <path d="M200 210 Q295 150 390 210 Z" fill="#E8D5AF" stroke="#C8A878" stroke-width="3"/>
+    <circle cx="105" cy="192" r="9" fill="#C9A227"/><circle cx="295" cy="192" r="9" fill="#C9A227"/>
+    <!-- upper floors -->
+    <rect x="10" y="210" width="380" height="200" fill="#EBD9B6"/>
+    <rect x="10" y="210" width="16" height="200" fill="#D6BE92"/><rect x="192" y="210" width="16" height="200" fill="#D6BE92"/><rect x="374" y="210" width="16" height="200" fill="#D6BE92"/>
+    <!-- windows with fanlights -->
+    <g fill="#3F6B5E">
+      <path d="M50 270 Q80 236 110 270 V380 H50 Z"/><path d="M120 270 Q150 236 180 270 V380 H120 Z"/>
+      <path d="M220 270 Q250 236 280 270 V380 H220 Z"/><path d="M290 270 Q320 236 350 270 V380 H290 Z"/>
+    </g>
+    <g stroke="#2D4F45" stroke-width="2"><path d="M80 252 V380 M150 252 V380 M250 252 V380 M320 252 V380 M50 300 H180 M220 300 H350"/></g>
+    <!-- tiled panels under windows -->
+    <rect x="44" y="384" width="142" height="22" fill="url(#tile)"/>
+    <rect x="214" y="384" width="142" height="22" fill="url(#tile)"/>
+    <!-- cornice -->
+    <rect x="4" y="410" width="392" height="16" fill="#CDB287"/>
+  </g>
+
+  <!-- ground floor with tiled walls -->
+  <rect x="10" y="426" width="380" height="210" fill="#EBD9B6"/>
+  <rect x="30" y="440" width="60" height="180" fill="url(#tile2)"/>
+  <rect x="140" y="440" width="50" height="180" fill="url(#tile)"/>
+  <rect x="210" y="440" width="50" height="180" fill="url(#tile)"/>
+  <rect x="310" y="440" width="60" height="180" fill="url(#tile2)"/>
+  <!-- doors with half-height pintu pagar -->
+  <rect x="95" y="450" width="40" height="170" fill="#5E4428"/>
+  <rect x="265" y="450" width="40" height="170" fill="#5E4428"/>
+  <g fill="#7A5A38" stroke="#4A3420" stroke-width="2">
+    <rect x="95" y="520" width="20" height="70"/><rect x="115" y="520" width="20" height="70"/>
+    <rect x="265" y="520" width="20" height="70"/><rect x="285" y="520" width="20" height="70"/>
+  </g>
+  <g fill="#C9A227"><circle cx="113" cy="555" r="2.5"/><circle cx="117" cy="555" r="2.5"/><circle cx="283" cy="555" r="2.5"/><circle cx="287" cy="555" r="2.5"/></g>
+
+  <!-- five-foot way, steps, road -->
+  <rect x="0" y="636" width="400" height="16" fill="#BFA67A"/>
+  <rect x="0" y="652" width="400" height="8" fill="#8F7A58"/>
+  <rect x="0" y="660" width="400" height="140" fill="#A49274"/>
+
+  <!-- Ah Hock with a paint tin and a bag of hinges -->
+  <g transform="translate(200 560)">
+    <circle cx="0" cy="0" r="11" fill="#C99B6D"/>
+    <path d="M-11 -3 q11 -14 22 0 q-11 -6 -22 0z" fill="#1F2A2E"/>
+    <path d="M-13 13 h26 l3 36 h-32 z" fill="#F6EFE3"/>
+    <path d="M6 13 l8 0 l-2 24 l-6 0 z" fill="#D9C4A0"/>
+    <path d="M-16 49 h32 l-2 18 h-28 z" fill="#2B3A3F"/>
+    <path d="M-10 67 v20 M10 67 v20" stroke="#C99B6D" stroke-width="7"/>
+    <path d="M-13 16 l-10 30 M13 16 l10 30" stroke="#C99B6D" stroke-width="6"/>
+    <!-- paint tin -->
+    <rect x="-34" y="44" width="16" height="20" fill="#B7B9B6" stroke="#7E827F" stroke-width="1.5"/>
+    <rect x="-34" y="44" width="16" height="5" fill="#0F5C5C"/>
+    <!-- paper bag -->
+    <path d="M18 42 h18 l-2 24 h-14 z" fill="#C9AE7E" stroke="#9C8257" stroke-width="1.5"/>
+  </g>
+</svg>

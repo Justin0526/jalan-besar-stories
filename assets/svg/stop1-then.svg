@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 800" role="img" aria-labelledby="t">
+  <title id="t">Illustration: the Big Road in the 1950s, with the soft-drinks factory, a lorry and Ah Hock walking to work</title>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F6E7C8"/>
+      <stop offset="1" stop-color="#EBD6AE"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="800" fill="url(#sky)"/>
+
+  <!-- morning sun -->
+  <circle cx="320" cy="110" r="38" fill="#F2C879" opacity="0.7"/>
+
+  <!-- factory building (Allenby House site) -->
+  <rect x="30" y="230" width="340" height="400" fill="#E3CDA2"/>
+  <path d="M20 230 H380 V212 H20 Z" fill="#C8A878"/>
+  <rect x="150" y="180" width="100" height="40" fill="#E3CDA2"/>
+  <path d="M140 180 H260 V168 H140 Z" fill="#C8A878"/>
+  <!-- upper windows -->
+  <g fill="#3F6B5E">
+    <rect x="55" y="255" width="44" height="80"/><rect x="125" y="255" width="44" height="80"/>
+    <rect x="231" y="255" width="44" height="80"/><rect x="301" y="255" width="44" height="80"/>
+  </g>
+  <g stroke="#2D4F45" stroke-width="2"><path d="M77 255 V335 M147 255 V335 M253 255 V335 M323 255 V335"/></g>
+  <!-- name band -->
+  <rect x="60" y="355" width="280" height="40" fill="#2F4A44"/>
+  <rect x="66" y="360" width="268" height="30" fill="none" stroke="#C9A227" stroke-width="1.5"/>
+  <text x="200" y="382" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="700"
+        fill="#F3E6CC" letter-spacing="1.5">FRAMROZ · AERATED WATER</text>
+  <!-- loading bays -->
+  <g fill="#4A3A28">
+    <rect x="55" y="420" width="80" height="210"/><rect x="160" y="420" width="80" height="210"/><rect x="265" y="420" width="80" height="210"/>
+  </g>
+  <!-- crates of bottles -->
+  <g fill="#A8875C" stroke="#7A5E3A" stroke-width="1.5">
+    <rect x="170" y="580" width="30" height="22"/><rect x="202" y="580" width="30" height="22"/>
+    <rect x="186" y="558" width="30" height="22"/>
+  </g>
+  <g fill="#7FA8A0">
+    <rect x="174" y="574" width="4" height="8"/><rect x="182" y="574" width="4" height="8"/><rect x="190" y="574" width="4" height="8"/>
+    <rect x="206" y="574" width="4" height="8"/><rect x="214" y="574" width="4" height="8"/><rect x="222" y="574" width="4" height="8"/>
+    <rect x="190" y="552" width="4" height="8"/><rect x="198" y="552" width="4" height="8"/><rect x="206" y="552" width="4" height="8"/>
+  </g>
+
+  <!-- the sweet smell drifting out -->
+  <g fill="none" stroke="#C8553D" stroke-width="2.5" stroke-linecap="round" opacity="0.55">
+    <path d="M200 420 q-14 -20 0 -40 q14 -20 0 -40"/>
+    <path d="M230 425 q-12 -18 0 -36 q12 -18 0 -36"/>
+    <path d="M170 425 q-12 -18 0 -36 q12 -18 0 -36"/>
+  </g>
+
+  <!-- five-foot way and kerb -->
+  <rect x="0" y="630" width="400" height="16" fill="#BFA67A"/>
+  <rect x="0" y="646" width="400" height="8" fill="#8F7A58"/>
+
+  <!-- the Big Road -->
+  <rect x="0" y="654" width="400" height="146" fill="#A49274"/>
+  <path d="M0 730 H400" stroke="#C9B894" stroke-width="3" stroke-dasharray="26 18"/>
+
+  <!-- an old lorry -->
+  <g transform="translate(210 670)">
+    <rect x="0" y="10" width="120" height="50" rx="3" fill="#3F6B5E"/>
+    <path d="M120 22 h34 l18 22 v16 h-52 z" fill="#2F4A44"/>
+    <rect x="128" y="28" width="22" height="16" fill="#CFE0DA"/>
+    <g fill="#1F2A2E"><circle cx="30" cy="64" r="13"/><circle cx="148" cy="64" r="13"/></g>
+    <g fill="#9EA3A7"><circle cx="30" cy="64" r="5"/><circle cx="148" cy="64" r="5"/></g>
+  </g>
+
+  <!-- Ah Hock walking, towel over shoulder -->
+  <g transform="translate(90 560)">
+    <circle cx="0" cy="0" r="11" fill="#C99B6D"/>
+    <path d="M-11 -3 q11 -14 22 0 q-11 -6 -22 0z" fill="#1F2A2E"/>
+    <path d="M-13 13 h26 l3 36 h-32 z" fill="#F6EFE3"/>
+    <path d="M6 13 l8 0 l-2 24 l-6 0 z" fill="#D9C4A0"/>
+    <path d="M-16 49 h32 l-2 18 h-28 z" fill="#2B3A3F"/>
+    <path d="M-8 67 l-8 20 M8 67 l8 20" stroke="#C99B6D" stroke-width="7" stroke-linecap="round"/>
+    <path d="M-13 16 l-12 26 M13 16 l12 26" stroke="#C99B6D" stroke-width="6" stroke-linecap="round"/>
+  </g>
+
+  <!-- a bicycle passing -->
+  <g fill="none" stroke="#2B3A3F" stroke-width="3" transform="translate(-30 30)">
+    <circle cx="80" cy="712" r="18"/><circle cx="136" cy="712" r="18"/>
+    <path d="M80 712 L102 684 L126 684 L136 712 M102 684 L108 712 L80 712 M126 684 L120 676 M98 678 h10"/>
+  </g>
+</svg>
