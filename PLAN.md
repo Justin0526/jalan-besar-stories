@@ -10,6 +10,7 @@ It's a demo, not a product:
 - Only the successful path. No error screens, accounts, settings or backend.
 - Anything not on screen is faked: no GPS, no live camera, no booking.
 - The "AR" view is simulated: a view of the spot today with a 1950s illustration on top.
+- The Making Station is **hands-on, in real life**. The phone doesn't replace it (see below).
 
 Place names are used to make the route feel real. No partnership with any business is implied.
 
@@ -20,7 +21,7 @@ Place names are used to make the route feel real. No partnership with any busine
 | Chapter Festival (one era per edition) | Home: Chapter 3 open, past chapters, next chapter teased |
 | Persona Play | Meet Ah Hock, a fictional 1950s hardware shop apprentice, with a costume guide |
 | AR story route | 5 stops: Street View preview, then a then/now view you can drag |
-| Making station | Stamp your name on a metal tag |
+| Making station | Go into a local hardware shop and stamp your name into a real metal tag by hand. The app guides you in and keeps a digital copy |
 | Recap | Shareable chapter card |
 | After the festival | Year-round story stops, Youth Story Crew sign-up, next festival teaser |
 
@@ -34,11 +35,24 @@ Place names are used to make the route feel real. No partnership with any busine
    - 5a. Head there (Street View)
    - 5b. Then/now view
    - 5c. Story card
-6. Making Station (replaces 5b and 5c at stop 3)
+6. Making Station (replaces 5b and 5c at stop 3):
+   - 6a. Step inside: what you'll make and how, then "I'm done making"
+   - (the making itself happens by hand in the shop, off the phone)
+   - 6b. Your tag: type what you stamped and see a digital copy for your recap
 7. Recap card
 8. The story doesn't end here
 
 Rules: one main button per screen, and a back arrow at the top left.
+
+## Making Station: real vs phone
+
+| | In real life | In the demo |
+|---|---|---|
+| Going in | The shopkeeper welcomes you to the workbench | Screen 6a explains what you'll make |
+| **The making** | **You stamp a real metal tag by hand** | **Not on the phone.** The presenter explains it happens in the shop |
+| Afterwards | You keep the real tag | Screen 6b saves a digital copy for the recap card |
+
+The station exists to bring people into a local business for a real, hands-on heritage skill. The app supports that; it doesn't turn it into a phone game.
 
 ## Requirements
 
@@ -73,7 +87,7 @@ Rules: one main button per screen, and a back arrow at the top left.
 1. ~~Skeleton: all 8 screens, golden path working, deployed~~ (done)
 2. Polish one stop fully (stop 2)
 3. Copy the pattern to stops 1, 4 and 5
-4. Making Station polish
+4. Making Station: add the 6a "Step inside" screen, then polish the 6b digital tag
 5. Recap and final screen polish
 6. Splash, map animations, illustrations
 7. Test on real phones and fix anything that breaks the path
@@ -82,6 +96,7 @@ Rules: one main button per screen, and a back arrow at the top left.
 
 - [ ] The full path runs on an iPhone and an Android phone from the live link.
 - [ ] The same path works on a laptop for the projector.
-- [ ] The then/now view, stop stamp, metal tag and recap card animate smoothly.
+- [ ] The then/now view, stop stamp, digital tag and recap card animate smoothly.
+- [ ] A viewer can tell that the Making Station is hands-on in the shop, not a phone activity.
 - [ ] Editing `content.js` changes text and stops without code changes.
 - [ ] No console errors.
