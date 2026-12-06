@@ -205,28 +205,104 @@
 @keyframes sparkle { to { opacity: 0; transform: translate(var(--dx), var(--dy)) scale(0.3); } }
 
 /* 7 Recap */
+.recap-eyebrow { text-align: center; }
 .recap-card {
-  position: relative;
+  position: relative; overflow: hidden;
   background: var(--teal); color: var(--white);
-  border-radius: var(--radius); padding: var(--space-6) var(--space-5);
+  border-radius: var(--radius);
   box-shadow: var(--shadow);
   animation: card-flip 700ms var(--ease) both;
   transform-origin: center;
 }
 @keyframes card-flip { from { opacity: 0; transform: perspective(800px) rotateY(-80deg); } }
-.recap-card .eyebrow { color: var(--brass); }
-.recap-card h1 { font-size: 1.75rem; }
-.recap-card .icon-btn { position: absolute; top: var(--space-4); right: var(--space-4); }
-.stats { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-3); margin: var(--space-5) 0; }
+/* Peranakan-style tile band along the top */
+.recap-tiles {
+  height: 14px;
+  background:
+    radial-gradient(circle at 7px 7px, var(--terracotta) 3px, transparent 3.5px) 0 0 / 14px 14px,
+    linear-gradient(45deg, transparent 40%, var(--brass) 40% 60%, transparent 60%) 0 0 / 14px 14px,
+    var(--paper);
+}
+.recap-inner { padding: var(--space-5) var(--space-5) var(--space-3); }
+.recap-card .eyebrow { color: var(--brass); padding-right: 52px; }
+.recap-card h1 { font-size: 1.6rem; }
+.recap-card .icon-btn { position: absolute; top: calc(14px + var(--space-3)); right: var(--space-3); }
+
+/* row of 5 passport stamps, thunking in one after another */
+.mini-stamps {
+  list-style: none; padding: 0; margin: var(--space-4) 0 0;
+  display: grid; grid-template-columns: repeat(5, 1fr); gap: var(--space-2);
+}
+.mini-stamp {
+  aspect-ratio: 1; border-radius: 50%;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  border: 2px dashed var(--brass); color: var(--brass);
+  text-align: center; line-height: 1;
+  animation: mini-thunk 450ms var(--ease) both;
+  animation-delay: calc(700ms + var(--i) * 180ms);
+}
+.mini-stamp:nth-child(odd) { --r: -8deg; }
+.mini-stamp:nth-child(even) { --r: 6deg; }
+.mini-stamp-num { font: 700 1.1rem var(--font-display); }
+.mini-stamp-title { font-size: 0.45rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; margin-top: 2px; padding: 0 2px; }
+.mini-stamp--missed { opacity: 0.3; border-style: dotted; }
+@keyframes mini-thunk {
+  0%   { opacity: 0; transform: scale(1.8) rotate(0deg); }
+  70%  { opacity: 1; transform: scale(0.92) rotate(var(--r)); }
+  100% { opacity: 1; transform: scale(1) rotate(var(--r)); }
+}
+
+.stats { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-3); margin: var(--space-4) 0; }
 .stat { padding: var(--space-3); border-radius: var(--radius-sm); background: rgba(255, 255, 255, 0.1); }
-.stat strong { display: block; font: 700 1.75rem var(--font-display); }
-.recap-line { font-family: var(--font-display); font-style: italic; font-size: 1.125rem; }
+.stat strong { display: block; font: 700 1.6rem var(--font-display); }
+.recap-card .tag--small { margin: var(--space-2) auto var(--space-3); }
+.recap-line { font-family: var(--font-display); font-style: italic; font-size: 1.125rem; text-align: center; margin-bottom: var(--space-2); }
+
+/* ticket-stub edge */
+.perforation {
+  position: relative; height: 0; margin: var(--space-3) 0;
+  border-top: 2px dashed rgba(246, 239, 227, 0.45);
+}
+.perforation::before, .perforation::after {
+  content: ""; position: absolute; top: -11px;
+  width: 20px; height: 20px; border-radius: 50%;
+  background: var(--paper);
+}
+.perforation::before { left: -10px; }
+.perforation::after { right: -10px; }
+.recap-foot {
+  margin: 0; padding: 0 var(--space-5) var(--space-4);
+  text-align: center; font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase;
+  color: rgba(246, 239, 227, 0.7);
+}
 
 /* 8 After */
 .after-cards { display: grid; gap: var(--space-3); }
-.after-cards .card h3 { margin-bottom: var(--space-2); }
-.after-cards .card p:last-child { margin-bottom: 0; }
-.card--crew { border: 2px solid var(--terracotta); }
+.after-card { display: flex; gap: var(--space-3); align-items: flex-start; }
+.after-card h3 { margin-bottom: var(--space-2); }
+.after-card p:last-child { margin-bottom: 0; }
+.after-icon {
+  flex: none; width: 40px; height: 40px; border-radius: 12px;
+  display: grid; place-items: center;
+  background: rgba(15, 92, 92, 0.1); color: var(--teal);
+}
+.after-icon svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.after-icon--accent { background: rgba(200, 85, 61, 0.12); color: var(--terracotta); }
+.after-icon--muted { background: rgba(31, 42, 46, 0.06); color: var(--ink-soft); }
+.card--crew { border: 2px solid var(--terracotta); transition: border-color var(--dur), background var(--dur); }
 .card--crew .btn { margin-top: var(--space-3); }
-.success { color: var(--teal); font-weight: 600; }
-.restart { display: flex; justify-content: center; margin-top: var(--space-3); }
+.card--joined { border-color: var(--teal); background: #F1F7F5; }
+.card--next { background: transparent; border: 2px dashed var(--line); box-shadow: none; }
+.success {
+  display: flex; align-items: center; gap: var(--space-3);
+  margin: var(--space-3) 0 0; color: var(--teal); font-weight: 600;
+  animation: fade-up var(--dur) var(--ease) both;
+}
+.success-check {
+  flex: none; width: 32px; height: 32px; border-radius: 50%;
+  display: grid; place-items: center;
+  background: var(--teal); color: var(--white); font-weight: 700;
+  animation: pop 450ms var(--ease-spring) both;
+}
+@keyframes pop { from { transform: scale(0); } to { transform: scale(1); } }
+.restart { display: flex; justify-content: center; margin-top: var(--space-4); }

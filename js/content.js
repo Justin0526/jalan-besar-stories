@@ -67,7 +67,7 @@ export const CONTENT = {
       streetViewEmbed: "https://www.google.com/maps/embed?pb=!3m2!1sen!2ssg!4v1796530749464!5m2!1sen!2ssg!6m8!1m7!1s7FmQbO7Bu6ZvrvLKp8LNZA!2m2!1d1.311623658084194!2d103.8593949380567!3f306.96158!4f2.1055300000000017!5f0.7820865974627469",
       nowPhoto: null,
       activity: "Stamp your name into a real metal tag",   // done by hand in the shop
-      duration: "about 10 minutes",                        // confirm with the shop
+      duration: "about 10 minutes",                        // estimate for the demo
       steps: ["Pick your letter punches", "Line them up on the tag", "Strike each one with the hammer"],
       copyNote: "Keep the real one. This copy goes on your chapter card.",
       story: "Master opens a box of steel letter punches. \"Hold it straight, strike once, strike clean.\" My first H comes out crooked. My second one doesn't.",
