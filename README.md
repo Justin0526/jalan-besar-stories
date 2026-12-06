@@ -6,6 +6,8 @@ School project prototype. Not a real service; everything off-screen is faked.
 
 Live: https://justin0526.github.io/jalan-besar-stories/
 
+What it has to do and how it's built: [PLAN.md](PLAN.md)
+
 ## Editing text
 
 All story text, stops and Street View links are in `js/content.js`. Anything in `[square brackets]` is a placeholder still to be written. You don't need to touch any other file to change the words.
